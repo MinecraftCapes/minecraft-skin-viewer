@@ -103,9 +103,13 @@ export function applyCape(playerObject, image) {
         canvasHeight = 32 * (image.height / 17)
         needsElytra = true
     } else if (image.width == 92 && image.height == 44) {
-        // OptiFine (Cape and Elytra)
+        // OptiFine Banner (Cape and Elytra)
         canvasWidth = 128
         canvasHeight = 64
+    } else if (image.width == 46 && image.height == 22) {
+        // OptiFine (OF)
+        canvasWidth = 64
+        canvasHeight = 32
     } else if (image.width === image.height * 2 && image.width % 64 === 0) {
         // Regular Static Capes (64x32 scaled up)
         canvasWidth = image.width
