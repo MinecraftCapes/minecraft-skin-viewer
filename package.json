@@ -38,7 +38,7 @@
     "axios": "^1.23.0",
     "bootstrap": "^5.3.9",
     "eslint": "^10.17.0",
-    "eslint-config-prettier": "^10.2.0",
+    "eslint-config-prettier": "^10.3.0",
     "eslint-plugin-prettier": "^5.5.7",
     "eslint-plugin-vue": "^10.14.0",
     "globals": "^17.15.1",
@@ -50,11 +50,7 @@
   },
   "dependencies": {
     "@types/three": "^0.188.0",
+    "cf": "^1.4.0",
     "three": "^0.188.0"
-  },
-  "allowScripts": {
-    "sharp@0.34.5": true,
-    "esbuild@0.28.1": true,
-    "workerd@1.20261006.1": true
   }
 }
